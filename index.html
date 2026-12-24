@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leizl Durias // Mini Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        <span class="dot"></span>
+        <span class="mono" id="brand-handle">leizl_durias.dev</span>
+      </a>
+      <ul class="nav-links mono">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero hero-split">
+      <div class="hero-content">
+        <span class="tag mono">CTU DANAO // WEB SYSTEMS FINAL PROJECT</span>
+        <h1>Hi, I’m <span id="hero-name">Leizl Durias</span>.<br />Building clean web interfaces.</h1>
+        <p class="lead" id="hero-bio">
+          BSIT - 2B Day student at Cebu Technological University – Danao Campus. Focused on
+          minimal front-end engineering, responsive layouts, and practical web tools.
+        </p>
+        <div class="actions mono">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-ghost" id="github-link" href="https://github.com/your-username/mini-portfolio" target="_blank" rel="noreferrer">GitHub Repo</a>
+          <button class="btn btn-ghost" id="copy-url-btn" type="button">Copy Live URL</button>
+        </div>
+      </div>
+
+      <aside class="hero-media" aria-label="Profile picture">
+        <div class="photo-frame" id="photo-frame">
+          <div class="photo-bar mono">
+            <span>PROFILE.JPG</span>
+            <span>● LIVE</span>
+          </div>
+          <img id="profile-photo" src="profile.jpg" alt="Leizl Durias portrait" />
+        </div>
+      </aside>
+    </section>
+
+    <section id="about">
+      <div class="section-head">
+        <h2>About & Stack</h2>
+        <span class="mono">01 / PROFILE</span>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="card-top mono">
+            <span>STUDENT INFO</span>
+            <span>ACTIVE</span>
+          </div>
+          <h3 id="student-meta">BSIT - 2B Day</h3>
+          <p>College of Technology — Web Systems Final Project hosted via GitHub and Vercel.</p>
+          <div class="chips mono">
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS3</span>
+            <span class="chip">JavaScript</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-top mono">
+            <span>WORKFLOW</span>
+            <span>CI/CD</span>
+          </div>
+          <h3>Git & Cloud Deployment</h3>
+          <p>Version-controlled commits pushed to GitHub with automatic preview and production builds on Vercel.</p>
+          <div class="chips mono">
+            <span class="chip">GitHub</span>
+            <span class="chip">Vercel</span>
+            <span class="chip">Responsive UI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <span class="mono">02 / SELECTED WORK</span>
+      </div>
+      <div class="filters mono" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="ui">UI</button>
+      </div>
+      <div class="grid" id="project-grid"></div>
+    </section>
+
+    <section id="contact">
+      <div class="section-head">
+        <h2>Submission & Links</h2>
+        <span class="mono">03 / DEPLOYMENT</span>
+      </div>
+      <div class="contact-box">
+        <div>
+          <h3>Ready for Google Classroom</h3>
+          <p class="mono" style="font-size: 0.85rem; color: var(--muted);" id="vercel-display">
+            https://mini-portfolio-xxxx.vercel.app
+          </p>
+        </div>
+        <div class="actions mono">
+          <a class="btn btn-primary" href="mailto:your.email@example.com">Email Me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container mono">
+    <span id="footer-text">© 2026 Leizl Durias — Mini Portfolio</span>
+    <span>Light Pink Cyber Minimal</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
